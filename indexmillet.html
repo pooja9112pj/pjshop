@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>pj’shop — Millet kits by Pooja Mathivanan</title>
+<meta name="claude:search" content="A one-page demo store for pj’shop, run by Pooja Mathivanan, who teaches the benefits of millets. Shows millet kits (finger, foxtail, pearl, sorghum, little millet), digital meal plan and recipe eBook, plus a bundle. Warm off-white with orange and gold accents, dark highlight sections. Buy buttons only open a demo popup.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Learn the benefits of millets with Pooja Mathivanan. Ragi, foxtail millet and bajra kits — demo store.">
+<meta name="theme-color" content="#FAF8F5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="pj’shop — Millet kits">
+<meta property="og:description" content="Learn the benefits of millets with Pooja Mathivanan. Demo store.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌾%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--ink:#14141A;--muted:#5d5d66;--accent:#FF6A3D;--card:#fff;--line:#ebe6df;--shadow:0 8px 30px rgba(20,20,26,.07);--r:20px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.12;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,9vw,4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,6vw,2.5rem);font-weight:700;text-align:center}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.sub{color:var(--muted);text-align:center;max-width:560px;margin:12px auto 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(20,20,26,.15)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.block{width:100%}
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);margin-top:calc(-1 * env(safe-area-inset-top,0px))}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.logo{font:800 1.35rem "Inter Tight",sans-serif;text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:6px}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;text-decoration:none;font-weight:500}
+nav a:hover{color:var(--accent)}
+/* hero */
+.hero{text-align:center;padding:72px 0 56px}
+.hero p.lead{max-width:600px;margin:18px auto 30px;color:var(--muted);font-size:1.1rem}
+.hero .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:500;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.cta-row{display:flex;flex-direction:column;gap:12px;align-items:stretch;max-width:360px;margin:0 auto}
+/* cards */
+.grid{display:grid;gap:20px;margin-top:40px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:28px 24px;border:1px solid var(--line)}
+.step .num{display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;align-items:center;justify-content:center;font:700 1.1rem "Inter Tight",sans-serif;margin-bottom:14px}
+.step p,.who p{color:var(--muted);margin-top:8px}
+.product{display:flex;flex-direction:column;position:relative}
+.product .emoji{font-size:2.8rem;line-height:1}
+.product h3{margin-top:14px}
+.product .benefit{color:var(--muted);margin-top:6px}
+.product ul{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:8px;font-size:.95rem}
+.product li{padding-left:26px;position:relative}
+.product li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.product .foot{margin-top:auto}
+.price{font:800 1.7rem "Inter Tight",sans-serif;margin-bottom:14px}
+.price small{display:block;font:400 .8rem Inter,sans-serif;color:var(--muted)}
+.product.featured{border:2px solid var(--accent);background:linear-gradient(180deg,#fff,#fff3ee)}
+.badge{position:absolute;top:-14px;left:24px;background:var(--accent);color:#fff;font-weight:600;font-size:.8rem;padding:6px 14px;border-radius:999px}
+.who .emoji{font-size:2rem}
+.quote p{color:var(--muted);font-style:italic}
+.quote .by{margin-top:14px;font-size:.85rem;font-style:normal;font-weight:600;color:var(--ink)}
+/* faq */
+.faq{max-width:720px;margin:36px auto 0;display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+summary{cursor:pointer;min-height:56px;padding:14px 22px;font-weight:600;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:var(--r)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;color:var(--muted)}
+/* cta + footer */
+.band{background:var(--ink);color:#fff;text-align:center;border-radius:28px;padding:52px 24px;margin:0 20px}
+.band p{color:#cfcfd6;margin:12px auto 26px;max-width:480px}
+footer{text-align:center;padding:40px 20px calc(40px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.92rem;display:grid;gap:6px}
+footer a{color:var(--ink);font-weight:600}
+/* sticky bundle */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(250,248,245,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+@media(min-width:760px){.sticky{display:none}}
+@media(max-width:759px){body{padding-bottom:80px}}
+/* modal */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(20,20,26,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.overlay.open{display:flex}
+.modal{background:#fff;border-radius:var(--r);padding:36px 28px 28px;max-width:380px;width:100%;text-align:center;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pop .35s cubic-bezier(.2,1.2,.4,1)}
+.modal h3{font-size:1.5rem;margin-bottom:8px}
+.modal p{color:var(--muted);margin-bottom:22px}
+.x{position:absolute;top:6px;right:6px;width:48px;height:48px;border:0;background:none;font-size:1.8rem;cursor:pointer;border-radius:50%;color:var(--ink)}
+@keyframes pop{from{opacity:0;transform:scale(.85) translateY(20px)}to{opacity:1;transform:none}}
+/* rich look */
+:root{--gold:#E8A33D}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 50% 0,#ffe0d2 0,transparent 70%),radial-gradient(circle at 92% 35%,#fff0c9 0,transparent 42%),radial-gradient(circle at 6% 70%,#ffe9dd 0,transparent 40%)}
+.hero h1 em{background:linear-gradient(90deg,var(--accent),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fl{position:absolute;font-size:2rem;opacity:.5;animation:fl 6s ease-in-out infinite;pointer-events:none}
+.f1{top:14%;left:6%}.f2{top:58%;right:7%;animation-delay:-2s}.f3{bottom:8%;left:12%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-14px) rotate(6deg)}}
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:14px 0;white-space:nowrap}
+.track{display:inline-flex;gap:36px;animation:mq 28s linear infinite;font:600 1rem "Inter Tight",sans-serif;letter-spacing:.04em}
+.track span::after{content:"✦";color:var(--gold);margin-left:36px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(20,20,26,.13)}
+.product{overflow:visible}
+.product::before{content:"";position:absolute;top:0;left:24px;right:24px;height:4px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.product .emoji{display:inline-flex;width:68px;height:68px;border-radius:20px;align-items:center;justify-content:center;background:linear-gradient(135deg,#fff1e8,#ffe2c2)}
+.tag{position:absolute;top:24px;right:20px;font-size:.72rem;font-weight:600;background:var(--ink);color:#fff;padding:4px 10px;border-radius:999px}
+.product.featured{border:2px solid var(--gold);box-shadow:0 14px 40px rgba(232,163,61,.25)}
+.badge{background:linear-gradient(90deg,var(--accent),var(--gold))}
+.dark{background:radial-gradient(circle at 20% 0,#2a2a36 0,var(--ink) 60%);color:#fff}
+.dark .sub{color:#cfcfd6}
+.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);box-shadow:none}
+.dark .card p{color:#cfcfd6}
+.dark .card h3{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.track{flex-wrap:wrap;justify-content:center;white-space:normal;width:100%;padding:0 16px;gap:10px 28px}.track span[aria-hidden]{display:none}.marquee{white-space:normal}}
+/* scroll reveal */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(min-width:760px){
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .grid.products{grid-template-columns:repeat(2,1fr)}
+ .cta-row{flex-direction:row;max-width:none;justify-content:center}
+ .band{margin:0 auto;max-width:1040px}
+}
+@media(min-width:1000px){.grid.products{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="pj’shop home">pj<span>’</span>shop</a>
+  <nav aria-label="Main">
+   <a href="#shop">Shop</a>
+   <a href="https://www.instagram.com/viva_la_vida_pj/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero"><span class="fl f1" aria-hidden="true">🌾</span><span class="fl f2" aria-hidden="true">🥣</span><span class="fl f3" aria-hidden="true">🌿</span>
+  <div class="wrap reveal">
+   <span class="eyebrow">🌾 Learn · Cook · Feel good</span>
+   <h1>Discover the power of <em>millets</em></h1>
+   <p class="lead">Hi, I’m Pooja Mathivanan. I teach the everyday benefits of millets — simple, practical and easy to start with.</p>
+   <div class="cta-row">
+    <a class="btn primary" href="#shop">Get the kits</a>
+    <a class="btn" href="https://www.instagram.com/viva_la_vida_pj/" target="_blank" rel="noopener">Watch on Instagram</a>
+   </div>
+  </div>
+ </section>
+
+ <div class="marquee" aria-label="Millets we cover"><div class="track"><span>Finger Millet</span><span>Foxtail Millet</span><span>Pearl Millet</span><span>Sorghum</span><span>Little Millet</span><span>Meal Plans</span><span>Recipes</span><span aria-hidden="true">Finger Millet</span><span aria-hidden="true">Foxtail Millet</span><span aria-hidden="true">Pearl Millet</span><span aria-hidden="true">Sorghum</span><span aria-hidden="true">Little Millet</span><span aria-hidden="true">Meal Plans</span><span aria-hidden="true">Recipes</span></div></div>
+
+ <section id="how">
+  <div class="wrap">
+   <h2 class="reveal">How it works</h2>
+   <div class="grid three">
+    <div class="card step reveal"><span class="num">1</span><h3>Pick your millet</h3><p>Choose the kit that matches what you want to focus on.</p></div>
+    <div class="card step reveal"><span class="num">2</span><h3>Learn the benefits</h3><p>Understand what each millet does for your body and your plate.</p></div>
+    <div class="card step reveal"><span class="num">3</span><h3>Make it a habit</h3><p>Add millets to your daily meals and follow along for more.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="shop">
+  <div class="wrap">
+   <h2 class="reveal">Choose your kit</h2>
+   <p class="sub reveal">Three everyday millets, or get all of them together.</p>
+   <div class="grid products" id="products"></div>
+  </div>
+ </section>
+
+ <section class="dark" id="why">
+  <div class="wrap">
+   <h2 class="reveal">Why millets?</h2>
+   <p class="sub reveal">Small grains, big everyday value.</p>
+   <div class="grid three">
+    <div class="card reveal"><h3>Nutrient-rich</h3><p>Fibre, minerals and slow-release energy in a single grain.</p></div>
+    <div class="card reveal"><h3>Easy swaps</h3><p>Use millets in rotis, porridge, dosa and more, in place of everyday staples.</p></div>
+    <div class="card reveal"><h3>Rooted in tradition</h3><p>Grains our kitchens have used for generations, made simple again.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="who">
+  <div class="wrap">
+   <h2 class="reveal">Who is this for?</h2>
+   <div class="grid three">
+    <div class="card who reveal"><span class="emoji">🌱</span><h3>Beginners</h3><p>New to millets and not sure where to start.</p></div>
+    <div class="card who reveal"><span class="emoji">🏡</span><h3>Busy families</h3><p>Looking for simple ways to eat a little healthier every day.</p></div>
+    <div class="card who reveal"><span class="emoji">💪</span><h3>Health-minded eaters</h3><p>Curious about fibre, minerals and steady energy from food.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <h2 class="reveal">What people say</h2>
+   <div class="grid three">
+    <figure class="card quote reveal" style="margin:0"><p>[Your real customer review here]</p><p class="by">[Customer name]</p></figure>
+    <figure class="card quote reveal" style="margin:0"><p>[Your real customer review here]</p><p class="by">[Customer name]</p></figure>
+    <figure class="card quote reveal" style="margin:0"><p>[Your real customer review here]</p><p class="by">[Customer name]</p></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="faq">
+  <div class="wrap">
+   <h2 class="reveal">Questions, answered</h2>
+   <div class="faq reveal">
+    <details><summary>Is this a real store?</summary><p>No — this is a demo store. Buttons show a popup and nothing is charged or collected.</p></details>
+    <details><summary>Which millet should I start with?</summary><p>Pick the one that matches your goal: ragi for calcium, foxtail for blood-sugar care, bajra for iron and energy.</p></details>
+    <details><summary>Where do the prices come from?</summary><p>Prices shown are per kg. Ragi and bajra use government average prices; foxtail uses a branded price.</p></details>
+    <details><summary>Are millets a medical treatment?</summary><p>No. Millets are a nutritious food, not a cure. Please speak to your doctor about any health condition.</p></details>
+    <details><summary>How can I learn more?</summary><p>Follow me on Instagram @viva_la_vida_pj for tips and updates.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="band reveal">
+   <h2>Ready to try millets?</h2>
+   <p>Start with one kit or take the full bundle.</p>
+   <button class="btn primary" data-buy="Complete Bundle" type="button">Get the Bundle</button>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <p><a href="https://www.instagram.com/viva_la_vida_pj/" target="_blank" rel="noopener">@viva_la_vida_pj on Instagram</a></p>
+ <p>Email: <a href="mailto:poojamathivanan911@gmail.com">poojamathivanan911@gmail.com</a></p>
+ <p>© <span id="yr">2026</span> pj’shop · Pooja Mathivanan</p>
+ <p>Demo site built with Claude.</p>
+</footer>
+
+<div class="sticky"><button class="btn primary block" data-buy="Complete Bundle" type="button">Get the Bundle</button></div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="modal">
+  <button class="x" id="close" type="button" aria-label="Close">×</button>
+  <h3 id="mt">🎉 Demo store — follow me for more!</h3>
+  <p>This is a demo, so nothing was purchased.</p>
+  <a class="btn primary block" href="https://www.instagram.com/viva_la_vida_pj/" target="_blank" rel="noopener">Follow</a>
+ </div>
+</div>
+
+<script>
+document.documentElement.classList.add("js");
+
+/* ============ PRODUCTS — edit everything here ============
+   Fields: emoji, name, benefit (1 line), bullets (3), price (display text),
+   note (small text under price), featured (true = highlighted), badge (optional) */
+var PRODUCTS = [
+  {
+    emoji: "🌾", name: "Finger Millet (Ragi)",
+    benefit: "Rich in calcium and fibre; good for bone strength and blood-sugar control.",
+    bullets: ["Calcium for stronger bones", "High in dietary fibre", "Supports blood-sugar control"],
+    price: "₹56", note: "per kg (govt. average)"
+  },
+  {
+    emoji: "🥣", name: "Foxtail Millet (Kangni / Thinai)",
+    benefit: "Low glycemic index; helps manage blood sugar and cholesterol.",
+    bullets: ["Low glycemic index", "Helps manage blood sugar", "Helps manage cholesterol"],
+    price: "₹128", note: "per kg (branded)"
+  },
+  {
+    emoji: "🌿", name: "Pearl Millet (Bajra)",
+    benefit: "High in iron and magnesium; supports heart health and steady energy.",
+    bullets: ["High in iron", "Magnesium for heart health", "Steady, lasting energy"],
+    price: "₹39", note: "per kg (govt. average)"
+  },
+  {
+    emoji: "🍞", name: "Sorghum (Jowar)",
+    benefit: "A fibre-rich, gluten-free grain for everyday rotis and porridge.",
+    bullets: ["High in dietary fibre", "Naturally gluten-free", "Great for rotis and porridge"],
+    price: "₹45", note: "per kg (approx. market price)"
+  },
+  {
+    emoji: "🍚", name: "Little Millet (Samai)",
+    benefit: "A light, easy-to-cook millet that works like rice on your plate.",
+    bullets: ["Cooks quickly", "Easy rice substitute", "Light on the stomach"],
+    price: "₹95", note: "per kg (approx. branded price)"
+  },
+  {
+    emoji: "📅", name: "7-Day Millet Meal Plan", tag: "Digital PDF",
+    benefit: "A simple week of millet meals so you never wonder what to cook.",
+    bullets: ["7 days of meal ideas", "Beginner friendly", "Printable shopping list"],
+    price: "₹99", note: "one-time, digital PDF"
+  },
+  {
+    emoji: "📖", name: "Millet Recipe eBook", tag: "Digital PDF",
+    benefit: "Easy everyday recipes to bring millets into your kitchen.",
+    bullets: ["Simple step-by-step recipes", "Breakfast to dinner ideas", "Read on any phone"],
+    price: "₹149", note: "one-time, digital PDF"
+  },
+  {
+    emoji: "🎁", name: "Complete Bundle",
+    benefit: "All three millets together — the full starter set.",
+    bullets: ["Ragi + Foxtail + Bajra", "Covers bones, sugar, iron and energy", "Best way to start"],
+    price: "₹199", note: "placeholder price — edit me", featured: true, badge: "Best value"
+  }
+];
+
+var overlay = document.getElementById("overlay"), lastFocus = null;
+function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+
+document.getElementById("products").innerHTML = PRODUCTS.map(function(p){
+  return '<article class="card product reveal' + (p.featured ? ' featured' : '') + '">' +
+    (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') +
+    (p.tag ? '<span class="tag">' + esc(p.tag) + '</span>' : '') +
+    '<span class="emoji" aria-hidden="true">' + p.emoji + '</span>' +
+    '<h3>' + esc(p.name) + '</h3><p class="benefit">' + esc(p.benefit) + '</p>' +
+    '<ul>' + p.bullets.map(function(b){return '<li>' + esc(b) + '</li>'}).join("") + '</ul>' +
+    '<div class="foot"><div class="price">' + esc(p.price) + '<small>' + esc(p.note) + '</small></div>' +
+    '<button class="btn primary block" type="button" data-buy="' + esc(p.name) + '">Buy</button></div></article>';
+}).join("");
+
+function openModal(){lastFocus=document.activeElement;overlay.classList.add("open");document.getElementById("close").focus()}
+function closeModal(){overlay.classList.remove("open");if(lastFocus)lastFocus.focus()}
+document.addEventListener("click", function(e){
+  if (e.target.closest("[data-buy]")) openModal();
+  else if (e.target === overlay || e.target.closest("#close")) closeModal();
+});
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && overlay.classList.contains("open")) closeModal(); });
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+var els = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, {threshold: .12});
+  els.forEach(function(el){ io.observe(el); });
+} else { els.forEach(function(el){ el.classList.add("in"); }); }
+</script>
+</body>
+</html>
